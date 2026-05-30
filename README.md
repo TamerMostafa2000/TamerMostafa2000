@@ -29,14 +29,14 @@ Turns paper Sysmex CBC reports into structured CSV data ready for analysis.
 
 ---
 
-### 🫀 Heart Disease Prediction *(coming soon)*
+### 🫀 Heart Disease Prediction 
 Machine Learning model predicting heart disease risk using CDC dataset of 300,000+ records.  
 Compared Logistic Regression, Decision Tree, Random Forest, and XGBoost.  
 `Python` `Scikit-learn` `XGBoost` `Pandas` `EDA`
 
 ---
 
-### 🏥 HCC Data Analysis *(coming soon)*
+### 🏥 HCC Data Analysis
 Exploratory Data Analysis on real clinical data of Hepatocellular Carcinoma patients.  
 Uncovered key risk factors using domain knowledge in medical laboratory science.  
 `Python` `Pandas` `Seaborn` `Matplotlib` `EDA`
